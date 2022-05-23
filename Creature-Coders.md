@@ -4,6 +4,7 @@ Creature Coders is a learn-to-code game made for ages 10 and up.
 Creature Coders shows the logic behind JavaScript in a fun, interactive way in game format. This game teaches players that learning to code is not just about understanding syntax, it’s also about thinking in a different way and applying that logic to solve problems. We want our players to understand that coding can be fun, and give users motivation to keep coming back to the app. 
 
 # Try Creature Coders!
+https://creature-coders.herokuapp.com 
 The best way to play Creature Coders is on the iPad. If you are viewing on the browser switch the dimensions through Dev Tools to iPad Air.
 
 # How to play
